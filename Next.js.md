@@ -4,6 +4,16 @@ https://nextjs.org/learn/basics/create-nextjs-app
 
 ```
 npm i next@latest react@latest react-dom@latest eslint-config-next@latest
+npx create-next-app@latest --typescript
+npm run dev
+```
+
+
+## Tutorial
+https://nextjs.org/learn/basics/create-nextjs-app
+
+```
+npm i next@latest react@latest react-dom@latest eslint-config-next@latest
 
 npx create-next-app@latest nextjs-blog --use-npm --example "https://github.com/vercel/next-learn/tree/master/basics/learn-starter"
 cd nextjs-blog
