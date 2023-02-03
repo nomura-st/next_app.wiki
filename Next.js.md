@@ -1,6 +1,6 @@
 # Next.js
 ## Tutorial
-https://nextjs.org/learn/basics/create-nextjs-app
+https://nextjs.org/docs/getting-started
 
 ```
 npm i next@latest react@latest react-dom@latest eslint-config-next@latest
