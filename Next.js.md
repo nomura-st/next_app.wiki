@@ -44,5 +44,16 @@ https://nextjs.org/learn/basics/assets-metadata-css/styling-tips
 ```
 
 ### Pre Render
-- [getStaticProps](https://nextjs.org/docs/basic-features/data-fetching#getstaticprops-static-generation) runs at build time in production, and…
+- [getStaticProps](https://nextjs.org/docs/basic-features/data-fetching#getstaticprops-static-generation) 
+  - runs at build time in production, and…
 Inside the function, you can fetch external data and send it as props to the page.
+  - Note: In development mode, [getStaticProps](https://nextjs.org/docs/basic-features/data-fetching#getstaticprops-static-generation) runs on each request instead.
+
+### Server Side Render(Render at Request Time)
+- [getServerSideProps](https://nextjs.org/docs/basic-features/data-fetching#getserversideprops-server-side-rendering)
+  - is called at request time, its parameter (context) contains request specific parameters.
+
+### Client Side Rendering(Fetching in Browser)
+- [useSWR](https://swr.vercel.app/)
+  - React hook for data fetching called [SWR](https://swr.vercel.app/). We highly recommend it if you’re fetching data on the client side. It handles caching,
+
