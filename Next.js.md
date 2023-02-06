@@ -1,5 +1,5 @@
 # Next.js
-## Tutorial
+## Install
 https://nextjs.org/docs/getting-started
 
 ```
@@ -9,7 +9,7 @@ npm run dev
 ```
 
 
-## Tutorial
+### Tutorial
 https://nextjs.org/learn/basics/create-nextjs-app
 
 ```
