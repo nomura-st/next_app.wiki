@@ -4,6 +4,8 @@ npm install redux react-redux @reduxjs/toolkit redux-logger --save
 npm install @types/react-redux @types/redux-logger --save-dev
 ```
 
+https://redux.js.org/tutorials/essentials/part-1-overview-concepts
+
 ## Term
 - Action
   - = Event
