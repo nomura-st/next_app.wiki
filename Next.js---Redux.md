@@ -42,12 +42,16 @@ export const xxxSlice = createSlice({
     value: ...
   },
   reducers: {
-    xxx: state => {...}, // ...
-    yyy: state => {...}, // ...
-    zzz: state => {...}, // ...
+    xxx: state => {...}, // =>Reducer
+    yyy: state => {...}, // =>Reducer
+    zzz: state => {...}, // =>Reducer
   }
 })
 
-export const { xxx, yyy, zzz} = xxxSlice.actions
-// sss/xxxのようなActionを生成する
+export const { xxx, yyy, zzz} = xxxSlice.actions // sss/xxxのようなActionを生成するAction Creator (Reducerと同じ名前)
+
+const newState = xxxSlice.reducer(
+  { value: 10 },
+  xxxSlice.actions.xxx()  // sss/xxxアクションをreducerに渡してstore変更実行
+)
 ```
