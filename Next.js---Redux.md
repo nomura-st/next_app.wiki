@@ -18,5 +18,36 @@ https://redux.js.org/tutorials/essentials/part-1-overview-concepts
   - getState ： 現在の値を取得
   - configureStore ： 
     Reducerを渡してstoreを生成
+```
+export default configureStore({
+  reducer: {
+    counter: counterReducer
+  }
+})
+```
+  - 上記の場合、
+    - state.counterを作る
+    - Actionがdispatchされたとき、counterReducerがstate.counterを変更する
+
   - store.dispatch ： 
     Actionを渡してStoreを変更(Reducerが実行される)＝Eventを起動
+
+- Slice ： 
+    a collection of Redux reducer logic and actions for a single feature
+
+```
+export const xxxSlice = createSlice({
+  name: 'sss',
+  initialState: {
+    value: ...
+  },
+  reducers: {
+    xxx: state => {...}, // ...
+    yyy: state => {...}, // ...
+    zzz: state => {...}, // ...
+  }
+})
+
+export const { xxx, yyy, zzz} = xxxSlice.actions
+// sss/xxxのようなActionを生成する
+```
