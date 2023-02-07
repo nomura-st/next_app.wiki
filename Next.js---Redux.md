@@ -55,3 +55,23 @@ const newState = xxxSlice.reducer(
   xxxSlice.actions.xxx()  // sss/xxxアクションをreducerに渡してstore変更実行
 )
 ```
+
+
+## Hooks
+- useSelector
+  -  Redux storeはコンポーネントファイルに直接importできないので、セレクタ関数を渡して現在値を取得する(store.getState()の代わり)
+```
+useSelector((state) => state.xxxx)
+```
+
+- useDispatch
+  -  Redux storeはコンポーネントファイルに直接importできないので、dispatch関数を取得する(store.dispatch(xxx())を直接実行する代わり)
+```
+const dispatch = useDispatch()
+...
+<button
+  onClick={() => dispatch(increment())}
+>
+```
+
+
