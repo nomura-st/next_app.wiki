@@ -79,3 +79,7 @@ const dispatch = useDispatch()
 ## createApi
 - Your application is expected to have only one createApi call in it
 - If your app does fetch data from multiple servers, you can either specify full URLs in each endpoint, or if necessary create separate API slices for each server.
+- With RTK Query, we typically export the entire "API slice" object itself, because it has several fields that may be useful.
+
+
+
