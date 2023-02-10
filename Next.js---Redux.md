@@ -97,3 +97,6 @@ const result = useMemo(() => {
   - tagTypes : createApiのrootに定義。使用するタグのリスト
   - providesTags : queriesにつけるタグ
   - invalidatesTags : mutationsにつけるタグ。同じタグが付いているqueriesを無効化する
+- まったく同じクエリを別のコンポーネントで使用した場合、キャッシュが使用される
+- 画面内の各コンポーネントが参照（使用）しているクエリが０（一度使ったクエリと同じものを使うコンポーネントがいなくなった）場合、そのクエリのキャッシュを削除
+
