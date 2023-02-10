@@ -74,6 +74,17 @@ const dispatch = useDispatch()
 >
 ```
 
+- useMemo
+  - 以前行われた計算の結果をキャッシュし、useMemoが属するコンポーネントが再レンダリングしても、useMemoの第2引数（deps）が更新されていない場合は計算をスキップして以前の結果を使う
+
+```
+const result = useMemo(() => {
+  return すごく重い計算(計算に必要ななんらかのデータ);
+}, [計算に必要ななんらかのデータ]);
+```
+
+
+
 # RTK Query
 
 ## createApi
