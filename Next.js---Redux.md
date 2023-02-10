@@ -91,6 +91,9 @@ const result = useMemo(() => {
 - Your application is expected to have only one createApi call in it
 - If your app does fetch data from multiple servers, you can either specify full URLs in each endpoint, or if necessary create separate API slices for each server.
 - With RTK Query, we typically export the entire "API slice" object itself, because it has several fields that may be useful.
-- getPostsというエンドポイントを作ると、useGetPostsQuery (use + getPosts + Query/Mutation)が作られる
-
-
+- getPostsというエンドポイントを作ると、useGetPostsQuery (use + getPosts + Query/Mutation)というHookが作られる
+- useGetPostsQueryのパラメータは1つ（複数の場合はオブジェクト化する）
+- queriesとmutationsを"tags"で紐づける
+  - tagTypes : createApiのrootに定義。使用するタグのリスト
+  - providesTags : queriesにつけるタグ
+  - invalidatesTags : mutationsにつけるタグ。同じタグが付いているqueriesを無効化する
